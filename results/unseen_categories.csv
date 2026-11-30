@@ -1,0 +1,15 @@
+Feature,Split,TrainingCategories,UnseenCategories,AffectedFlights,AffectedPercentage
+Reporting_Airline,Validation,17,0,0,0.0
+Reporting_Airline,Testing,17,0,0,0.0
+Origin,Validation,369,2,8,0.0016256561046434834
+Origin,Testing,369,9,214,0.0435626069981089
+Dest,Validation,370,2,9,0.001828863117723919
+Dest,Testing,370,9,258,0.05251940469865465
+DepHour,Validation,24,0,0,0.0
+DepHour,Testing,24,0,0,0.0
+ArrHour,Validation,24,0,0,0.0
+ArrHour,Testing,24,0,0,0.0
+Month,Validation,12,0,0,0.0
+Month,Testing,12,0,0,0.0
+DayOfWeek,Validation,7,0,0,0.0
+DayOfWeek,Testing,7,0,0,0.0

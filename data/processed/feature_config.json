@@ -1,0 +1,52 @@
+{
+    "feature_set_a": [
+        "Reporting_Airline",
+        "Origin",
+        "Dest",
+        "DepHour",
+        "ArrHour",
+        "Month",
+        "DayOfWeek",
+        "Distance",
+        "CRSElapsedTime"
+    ],
+    "feature_set_b": [
+        "Reporting_Airline",
+        "Origin",
+        "Dest",
+        "DepHour",
+        "ArrHour",
+        "Month",
+        "DayOfWeek",
+        "Distance",
+        "CRSElapsedTime",
+        "AirlineDelayRate",
+        "OriginDelayRate",
+        "DestDelayRate",
+        "RouteDelayRate"
+    ],
+    "categorical_features": [
+        "Reporting_Airline",
+        "Origin",
+        "Dest",
+        "DepHour",
+        "ArrHour",
+        "Month",
+        "DayOfWeek"
+    ],
+    "target": "ArrDel15",
+    "random_state": 42,
+    "history_lag_days": 2,
+    "smoothing": 50,
+    "initial_prior": 0.2,
+    "train_years": [
+        2022,
+        2023
+    ],
+    "validation_years": [
+        2024
+    ],
+    "test_years": [
+        2025
+    ]
+}

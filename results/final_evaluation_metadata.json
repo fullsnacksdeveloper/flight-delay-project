@@ -1,0 +1,20 @@
+{
+    "training_period": "2022-2023",
+    "validation_period": "2024",
+    "test_period": "2025",
+    "test_observations": 491247,
+    "test_delayed_flights": 109781,
+    "test_non_delayed_flights": 381466,
+    "test_delay_rate": 0.22347413826445758,
+    "models_evaluated": 7,
+    "primary_metric": "ROC-AUC",
+    "threshold_selection": "Previously optimized using 2024 validation data",
+    "test_threshold_optimization": false,
+    "model_retraining": false,
+    "best_observed_test_model": {
+        "model": "Logistic Regression",
+        "feature_set": "B",
+        "roc_auc": 0.6488889967249651,
+        "f1": 0.41119727633818803
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "A": {
+        "model": "Logistic Regression",
+        "feature_set": "A",
+        "class_weight": "balanced",
+        "C": 1.0,
+        "solver": "lbfgs",
+        "max_iter": 500,
+        "threshold": 0.4956034719944,
+        "random_state": 42,
+        "training_time_seconds": 9.266156500088982,
+        "validation_roc_auc": 0.6561026314096648,
+        "validation_average_precision": 0.32266323489570936,
+        "validation_f1": 0.400870518143512
+    },
+    "B": {
+        "model": "Logistic Regression",
+        "feature_set": "B",
+        "class_weight": "balanced",
+        "C": 0.1,
+        "solver": "lbfgs",
+        "max_iter": 500,
+        "threshold": 0.49761295318603516,
+        "random_state": 42,
+        "training_time_seconds": 18.988529200083576,
+        "validation_roc_auc": 0.657152483185605,
+        "validation_average_precision": 0.32479743935084093,
+        "validation_f1": 0.40114026660638824
+    }
+}

@@ -1,0 +1,13 @@
+Model,Outcome,Count,Percentage
+Logistic Regression,Both correct,291273,59.292575832524165
+Logistic Regression,Both incorrect,183033,37.25885348918162
+Logistic Regression,B corrects A,10081,2.052124491345494
+Logistic Regression,B introduces error,6860,1.3964461869487244
+Random Forest,Both correct,263910,53.722465480705225
+Random Forest,Both incorrect,178471,36.330196418502304
+Random Forest,B corrects A,19228,3.914120595138494
+Random Forest,B introduces error,29638,6.033217505653979
+XGBoost,Both correct,262559,53.44745107858165
+XGBoost,Both incorrect,176990,36.02871875044529
+XGBoost,B corrects A,20123,4.096310002910959
+XGBoost,B introduces error,31575,6.427520168062095

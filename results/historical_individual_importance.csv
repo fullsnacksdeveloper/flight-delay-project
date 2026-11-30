@@ -1,0 +1,9 @@
+FeatureSet,OriginalFeature,Importance,Model
+B,AirlineDelayRate,0.0857783422050611,Random Forest
+B,RouteDelayRate,0.063165851859791,Random Forest
+B,OriginDelayRate,0.0495430479231036,Random Forest
+B,DestDelayRate,0.0389732887403464,Random Forest
+B,AirlineDelayRate,0.1631029041857965,XGBoost
+B,RouteDelayRate,0.0768455353160015,XGBoost
+B,OriginDelayRate,0.0334164382919377,XGBoost
+B,DestDelayRate,0.020659216361138,XGBoost

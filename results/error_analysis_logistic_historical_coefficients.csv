@@ -1,0 +1,5 @@
+FeatureSet,EncodedFeature,Coefficient,OriginalFeature,AbsCoefficient,OddsMultiplierPerEncodedUnit
+B,numerical__AirlineDelayRate,0.07576698,AirlineDelayRate,0.07576698,1.0787113
+B,numerical__OriginDelayRate,0.00066515023,OriginDelayRate,0.00066515023,1.0006653
+B,numerical__DestDelayRate,-0.029417451,DestDelayRate,0.029417451,0.97101104
+B,numerical__RouteDelayRate,0.08038011,RouteDelayRate,0.08038011,1.083699

@@ -1,0 +1,8 @@
+Metric,BestModel,FeatureSet,Score
+Accuracy,Dummy Classifier,Benchmark,0.7765258617355424
+Precision,Logistic Regression,B,0.31170143752996815
+Recall,Random Forest,B,0.6590029240032428
+F1,Logistic Regression,B,0.41119727633818803
+ROC_AUC,Logistic Regression,B,0.6488889967249651
+AveragePrecision,Logistic Regression,B,0.33402532799682166
+Specificity,Dummy Classifier,Benchmark,1.0

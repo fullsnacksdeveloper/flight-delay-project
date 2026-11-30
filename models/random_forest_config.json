@@ -1,0 +1,40 @@
+{
+    "A": {
+        "model": "Random Forest",
+        "feature_set": "A",
+        "configuration": "RF4",
+        "n_estimators": 100,
+        "max_depth": 25,
+        "min_samples_leaf": 10,
+        "class_weight": "balanced",
+        "max_features": "sqrt",
+        "max_samples": 0.5,
+        "bootstrap": true,
+        "criterion": "gini",
+        "random_state": 42,
+        "threshold": 0.4982814936053828,
+        "training_time_seconds": 586.0982517999364,
+        "validation_roc_auc": 0.6561515434826479,
+        "validation_average_precision": 0.32417935024312605,
+        "validation_f1": 0.39725484698697516
+    },
+    "B": {
+        "model": "Random Forest",
+        "feature_set": "B",
+        "configuration": "RF4",
+        "n_estimators": 100,
+        "max_depth": 25,
+        "min_samples_leaf": 10,
+        "class_weight": "balanced",
+        "max_features": "sqrt",
+        "max_samples": 0.5,
+        "bootstrap": true,
+        "criterion": "gini",
+        "random_state": 42,
+        "threshold": 0.4786595842434798,
+        "training_time_seconds": 728.4669017000124,
+        "validation_roc_auc": 0.6537111891514321,
+        "validation_average_precision": 0.32079128681816405,
+        "validation_f1": 0.3963632415045944
+    }
+}
