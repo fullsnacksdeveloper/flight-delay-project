@@ -1,0 +1,8 @@
+{
+  "input_dim": 829,
+  "threshold": 0.4709506034851074,
+  "best_epoch": 2,
+  "seed": 42,
+  "training_time_seconds": 94.63589610008057,
+  "positive_weight": 3.808460513178668
+}

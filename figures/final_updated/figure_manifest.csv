@@ -1,0 +1,17 @@
+Figure,Caption
+01_dataset_split,Annual cleaned sample sizes and observed delay prevalence.
+02_departure_risk,"Observed delay rate by scheduled departure hour, 2022–2023."
+03_model_auc,Validation and held-out test ROC-AUC; dummy ROC-AUC is 0.5.
+04_test_metrics,"Precision, recall and F1 on the 2025 test set."
+05_roc,Test curves with ROC-AUC or average precision in legend.
+06_precision_recall,Test curves with ROC-AUC or average precision in legend.
+07_historical_roc_auc,Observed change from adding historical features; independently optimized models.
+07_historical_f1,Observed change from adding historical features; independently optimized models.
+08_route_risk,2025 observed delay rate by historical route risk band.
+09_feature_importance,Within-model importance; measurements are not directly equivalent.
+09b_nn_permutation,"20,000 test flights; three permutations per original feature. Error bars are repeat SD, not confidence intervals."
+10_confusion_matrix,Counts and percentages within actual class.
+11_hour_errors,Eligible subgroups only; unchanged validation-selected threshold.
+12_month_errors,Eligible subgroups only; unchanged validation-selected threshold.
+13_nn_learning,Circles identify the best validation epochs.
+14_runtime,"Descriptive runtimes, not controlled hardware benchmarks."
